@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<documentoFiscalTeste>
+
+    <numero>1001</numero>
+
+    <serie>1</serie>
+
+    <dataEmissao>2026-12-01</dataEmissao>
+
+    <emitente>
+        <nome>Empresa Ficticia Ltda</nome>
+    </emitente>
+
+    <destinatario>
+        <nome>Cliente de Demonstracao</nome>
+    </destinatario>
+
+    <produtos>
+
+        <produto>
+            <codigo>001</codigo>
+            <descricao>Monitor LED</descricao>
+            <quantidade>2</quantidade>
+            <valorUnitario>500.00</valorUnitario>
+            <valorTotal>1000.00</valorTotal>
+        </produto>
+
+        <produto>
+            <codigo>002</codigo>
+            <descricao>Teclado Mecanico</descricao>
+            <quantidade>1</quantidade>
+            <valorUnitario>300.00</valorUnitario>
+            <valorTotal>300.00</valorTotal>
+        </produto>
+
+        <produto>
+            <codigo>003</codigo>
+            <descricao>Mouse sem Fio</descricao>
+            <quantidade>2</quantidade>
+            <valorUnitario>100.00</valorUnitario>
+            <valorTotal>200.00</valorTotal>
+        </produto>
+
+    </produtos>
+
+    <valorTotal>1500.00</valorTotal>
+
+</documentoFiscalTeste>
