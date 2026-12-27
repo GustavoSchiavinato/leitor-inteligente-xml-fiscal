@@ -123,7 +123,7 @@ También permite expandir documentos para consultar:
 - Inconsistencias detectadas.
 - Recomendaciones de revisión.
 
-imagens/04_classificacao_risco.png
+![Clasificación de riesgos y alertas](imagens/04_classificacao_risco.png)
 
 ---
 
@@ -140,7 +140,7 @@ Cada registro incluye:
 
 El panel permite filtrar registros y visualizar indicadores y gráficos de archivos importados, omitidos y con errores.
 
-imagens/05_historico_exportacoes.png
+![Historial de importaciones](imagens/05_historico_exportacoes.png)
 
 ---
 
@@ -159,7 +159,7 @@ La aplicación ofrece dos tipos de informes Excel:
 
 Los informes se descargan directamente desde el panel.
 
-imagens/06_exportar_dados.png
+![Exportación de datos](imagens/06_exportar_dados.png)
 
 ---
 
@@ -174,7 +174,7 @@ Las hojas de cálculo incluyen:
 - Columnas ajustadas.
 - Datos organizados para consulta.
 
-imagens/08_arquivo_relatorio_xml_fiscal.png
+![Informe XML Fiscal](imagens/08_arquivo_relatorio_xml_fiscal.png)
 
 ---
 
@@ -190,7 +190,7 @@ La clasificación se destaca mediante colores:
 
 Una hoja adicional contiene los detalles individuales de las alertas.
 
-imagens/09_arquivo_relatorio_inconsistencia.png
+![Informe de inconsistencias](imagens/09_arquivo_relatorio_inconsistencia.png)
 
 ---
 
